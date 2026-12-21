@@ -12,7 +12,7 @@ Regional sites · [PLU Finder Spain](https://plufinder.es/) · [PLU Finder Nethe
 
 ## Cold chain research
 
-PLU Finder is a major contributor to CogniGraph’s Myelin Coldchain (`myelin-coldchain`), a research AI model that checks whether a passage supports a claim about fresh produce handling. For example, it distinguishes a temperature given for ripening fruit from one recommended for storage.
+PLU Finder is a major contributor to [CogniGraph](https://cognigraphdb.com/)’s Myelin Coldchain (`myelin-coldchain`), a research AI model that checks whether a passage supports a claim about fresh produce handling. For example, it distinguishes a temperature given for ripening fruit from one recommended for storage.
 
 ## Developer resources
 
