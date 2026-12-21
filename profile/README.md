@@ -12,4 +12,4 @@
 
 Use the [PLU Finder API](https://app.plufinder.com/) to integrate produce lookups into retail software. The [PLU Finder Model Context Protocol (MCP) server](https://mcp.plufinder.com/) lets AI assistants query the database and report inconsistencies.
 
-PLU Finder is developed and operated by Gedank Rayze, Lda. in Lisbon, Portugal.
+PLU Finder is developed and operated by [Gedank Rayze, Lda.](https://gedankrayze.com/) in Lisbon, Portugal.
